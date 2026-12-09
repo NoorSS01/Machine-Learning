@@ -1,6 +1,9 @@
 This Repository Contains Implementation of All Labs Completed in Machine Learning Course.
 
 Each Lab has executed notebook
-And some Labs are having other relatedAAAAAAA
+And some Labs are having other related
 
-improved the HMM
+Improved HMM
+Improved CNN
+
+
